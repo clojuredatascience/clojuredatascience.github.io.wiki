@@ -1,5 +1,8 @@
 Welcome to the Clojure for Data Science wiki!
 
+### Chapter 2 - Statistical Inference
+
+An excellent resource on JavaScript interop from ClojureScript has been produced by Rafal Spacjer [here](http://www.spacjer.com/blog/2014/09/12/clojurescript-javascript-interop/).
 
 ### Chapter 3 - Correlation
 
@@ -7,6 +10,6 @@ Welcome to the Clojure for Data Science wiki!
 Correlation is not Causation. See [Tyler Vigen's Spurious Correlations](http://www.tylervigen.com/) and [XKCD 552](https://xkcd.com/552/).
 For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](http://timharford.com/2015/04/cigarettes-damn-cigarettes-and-statistics/).
 
-### Chapter 4
+### Chapter 4 - Big Data
 
 [[Installing Hadoop and Pig]]
