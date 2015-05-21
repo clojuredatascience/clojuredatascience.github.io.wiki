@@ -4,6 +4,8 @@ Welcome to the Clojure for Data Science wiki!
 
 An excellent resource on JavaScript interop from ClojureScript has been produced by Rafal Spacjer [here](http://www.spacjer.com/blog/2014/09/12/clojurescript-javascript-interop/).
 
+A neat visualisation of the relationship between z-score and the normal distribution is here: http://www.mathsisfun.com/data/standard-normal-distribution-table.html
+
 ### Chapter 3 - Correlation
 
 [[London 2012 Athletes]]
