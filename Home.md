@@ -2,6 +2,8 @@ Welcome to the Clojure for Data Science wiki!
 
 ### Chapter 2 - Statistical Inference
 
+Understanding Web Browsing Behaviours through Weibull Analysis of Dwell Time [PDF](http://research.microsoft.com/pubs/121500/dwelltimemodel_sigir2010.pdf)
+
 An excellent resource on JavaScript interop from ClojureScript has been produced by Rafal Spacjer [here](http://www.spacjer.com/blog/2014/09/12/clojurescript-javascript-interop/).
 
 A neat visualisation of the relationship between z-score and the normal distribution is here: http://www.mathsisfun.com/data/standard-normal-distribution-table.html
