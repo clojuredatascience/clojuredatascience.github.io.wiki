@@ -1,6 +1,6 @@
 Welcome to the Clojure for Data Science wiki!
 
-### Chapter 2 - Statistical Inference
+### Chapter 2 - Inference
 
 Understanding Web Browsing Behaviours through Weibull Analysis of Dwell Time [PDF](http://research.microsoft.com/pubs/121500/dwelltimemodel_sigir2010.pdf)
 
@@ -14,6 +14,8 @@ A neat visualisation of the relationship between z-score and the normal distribu
 Correlation is not Causation. See [Tyler Vigen's Spurious Correlations](http://www.tylervigen.com/) and [XKCD 552](https://xkcd.com/552/).
 For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](http://timharford.com/2015/04/cigarettes-damn-cigarettes-and-statistics/).
 
-### Chapter 4 - Big Data
+### Chapter 4 - Classification
+
+### Chapter 5 - Big Data
 
 [[Installing Hadoop and Pig]]
