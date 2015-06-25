@@ -18,6 +18,8 @@ For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](h
 
 ### Chapter 4 - Classification
 
+[Entopy in Information Theory vs Physical Systems](https://en.wikipedia.org/wiki/Entropy_in_thermodynamics_and_information_theory)
+
 ### Chapter 5 - Big Data
 
 [[Installing Hadoop and Pig]]
