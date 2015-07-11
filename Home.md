@@ -23,3 +23,7 @@ For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](h
 ### Chapter 5 - Big Data
 
 [[Installing Hadoop and Pig]]
+
+### Chapter 6 - Clustering
+
+[A Tutorial on Spectral Clustering by Ulrike von Luxburg](http://www.kyb.mpg.de/fileadmin/user_upload/files/publications/attachments/Luxburg07_tutorial_4488%5B0%5D.pdf)
