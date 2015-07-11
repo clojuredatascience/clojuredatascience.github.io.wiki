@@ -1,8 +1,8 @@
 Welcome to the Clojure for Data Science wiki!
 
-### Chapter 1 - Descriptive Statistics
+### Chapter 1 - Distributions
 
-### Chapter 2 - Inferential Statistics
+### Chapter 2 - Inference
 
 Understanding Web Browsing Behaviours through Weibull Analysis of Dwell Time [PDF](http://research.microsoft.com/pubs/121500/dwelltimemodel_sigir2010.pdf)
 
@@ -27,3 +27,11 @@ For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](h
 ### Chapter 6 - Clustering
 
 [A Tutorial on Spectral Clustering by Ulrike von Luxburg](http://www.kyb.mpg.de/fileadmin/user_upload/files/publications/attachments/Luxburg07_tutorial_4488%5B0%5D.pdf)
+
+### Chapter 7 - Recommendation
+
+### Chapter 8 - Network Analysis
+
+### Chapter 9 - Time Series
+
+### Chapter 10 - Visualization
