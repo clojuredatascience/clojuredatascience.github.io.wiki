@@ -34,4 +34,6 @@ For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](h
 
 ### Chapter 9 - Time Series
 
+[FFT analysis of sound](https://clojurefun.wordpress.com/2013/12/22/spectrograms-with-overtone/)
+
 ### Chapter 10 - Visualization
