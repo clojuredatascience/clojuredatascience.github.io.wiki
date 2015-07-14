@@ -31,6 +31,7 @@ For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](h
 ### Chapter 7 - Recommendation
 
 [More on Bloom filters](http://citeseer.ist.psu.edu/viewdoc/download;jsessionid=6CA79DD1A90B3EFD3D62ACE5523B99E7?doi=10.1.1.127.9672&rep=rep1&type=pdf)
+[A tutorial on principle component analysis](http://arxiv.org/pdf/1404.1100.pdf)
 
 ### Chapter 8 - Network Analysis
 
