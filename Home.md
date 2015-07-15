@@ -27,6 +27,7 @@ For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](h
 ### Chapter 6 - Clustering
 
 [A Tutorial on Spectral Clustering by Ulrike von Luxburg](http://www.kyb.mpg.de/fileadmin/user_upload/files/publications/attachments/Luxburg07_tutorial_4488%5B0%5D.pdf)
+[Hadoop's MapReduce tutorial](http://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html)
 
 ### Chapter 7 - Recommendation
 
