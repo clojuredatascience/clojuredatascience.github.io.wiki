@@ -2,6 +2,8 @@ Welcome to the Clojure for Data Science wiki!
 
 ### Chapter 1 - Distributions
 
+[Distribution of the results](http://www.cke.edu.pl/images/files/matura/informacje_o_wynikach/2013/2013_Matura.pdf) of the Matura exam, Poland 2013
+
 ### Chapter 2 - Inference
 
 Understanding Web Browsing Behaviours through Weibull Analysis of Dwell Time [PDF](http://research.microsoft.com/pubs/121500/dwelltimemodel_sigir2010.pdf)
