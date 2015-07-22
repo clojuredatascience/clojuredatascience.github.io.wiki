@@ -2,7 +2,11 @@ Welcome to the Clojure for Data Science wiki!
 
 ### Chapter 1 - Distributions
 
+[Election research](http://www.complex-systems.meduniwien.ac.at/elections/election.html) by the Complex Systems Research Group 
+
 [Distribution of the results](http://www.cke.edu.pl/images/files/matura/informacje_o_wynikach/2013/2013_Matura.pdf) of the Matura exam, Poland 2013
+
+More UK Election results from the [Electoral Commission](http://www.electoralcommission.org.uk/our-work/our-research/electoral-data)
 
 ### Chapter 2 - Inference
 
