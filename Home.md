@@ -4,17 +4,15 @@ If you're confused about anything in the book and you're looking for clarificati
 
 ### Chapter 1 - Distributions
 
-  * [Systematic detection of systematic election irregularities](http://www.complex-systems.meduniwien.ac.at/elections/election.html) including further datasets to analyse
-  * [Analysis of results, Poland's 2013 Matura exam](http://www.cke.edu.pl/images/files/matura/informacje_o_wynikach/2013/2013_Matura.pdf) [Polish]
+  * [Statisical Detection of Systematic Election Irregularities](http://www.complex-systems.meduniwien.ac.at/elections/election.html), including links to election results from around the world
+  * [Analysis of results, Poland's 2013 Matura exam](http://www.cke.edu.pl/images/files/matura/informacje_o_wynikach/2013/2013_Matura.pdf) [PDF, Polish]
   * [The UK Electoral Commission's data downloads](http://www.electoralcommission.org.uk/our-work/our-research/electoral-data)
 
 ### Chapter 2 - Inference
 
-Understanding Web Browsing Behaviours through Weibull Analysis of Dwell Time [PDF](http://research.microsoft.com/pubs/121500/dwelltimemodel_sigir2010.pdf)
-
-An excellent resource on JavaScript interop from ClojureScript has been produced by Rafal Spacjer [here](http://www.spacjer.com/blog/2014/09/12/clojurescript-javascript-interop/).
-
-A neat visualisation of the relationship between z-score and the normal distribution is here: http://www.mathsisfun.com/data/standard-normal-distribution-table.html
+  * [Understanding Web Browsing Behaviours through Weibull Analysis of Dwell Time](http://research.microsoft.com/pubs/121500/dwelltimemodel_sigir2010.pdf) [PDF]
+  * [ClojureScipt: JavaScript interop](http://www.spacjer.com/blog/2014/09/12/clojurescript-javascript-interop/), an excellent tutorial by Rafal Spacjer
+  * A browser simulation showing the relationship between [z-scores and the normal distribution](http://www.mathsisfun.com/data/standard-normal-distribution-table.html)
 
 ### Chapter 3 - Correlation
 
