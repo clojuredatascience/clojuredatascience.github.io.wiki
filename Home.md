@@ -1,4 +1,6 @@
-Welcome to the Clojure for Data Science wiki!
+Welcome to the Clojure for Data Science wiki.
+
+[Errata]
 
 ### Chapter 1 - Distributions
 
