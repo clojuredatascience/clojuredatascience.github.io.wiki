@@ -1,6 +1,6 @@
-Welcome to the Clojure for Data Science wiki.
+Welcome to the Clojure for Data Science wiki. Below you'll find links to more information on the subjects covered by the book.
 
-[Errata]
+If you're confused about anything in the book and you're looking for clarification, check the [[Errata]] to make sure it's not a known mistake.
 
 ### Chapter 1 - Distributions
 
