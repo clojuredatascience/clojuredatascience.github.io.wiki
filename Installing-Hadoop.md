@@ -1,6 +1,6 @@
 ## OS X
 
-The simplest way to install Hadoop and Pig on OS X is via Homebrew. The instructions for installing homebrew can be found at http://brew.sh/.
+The simplest way to install Hadoop on OS X is via Homebrew. The instructions for installing homebrew can be found at http://brew.sh/.
 
 Once this has been done, installing Hadoop to run in local mode is as simple as executing the following command
 
