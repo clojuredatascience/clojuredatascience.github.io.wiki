@@ -16,36 +16,30 @@ If you're confused about anything in the book and you're looking for clarificati
 
 ### Chapter 3 - Correlation
 
-[[London 2012 Athletes]]
-
-Correlation is not Causation. See [Tyler Vigen's Spurious Correlations](http://www.tylervigen.com/) and [XKCD 552](https://xkcd.com/552/).
-
-For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](http://timharford.com/2015/04/cigarettes-damn-cigarettes-and-statistics/).
+  * _"Correlation is not Causation"_. See [Tyler Vigen's Spurious Correlations](http://www.tylervigen.com/) and [XKCD 552](https://xkcd.com/552/)
+  * For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](http://timharford.com/2015/04/cigarettes-damn-cigarettes-and-statistics/)
 
 ### Chapter 4 - Classification
 
-[Entopy in Information Theory vs Physical Systems](https://en.wikipedia.org/wiki/Entropy_in_thermodynamics_and_information_theory)
+  * [Entopy in Information Theory vs Physical Systems](https://en.wikipedia.org/wiki/Entropy_in_thermodynamics_and_information_theory)
 
 ### Chapter 5 - Big Data
 
-[[Installing Hadoop]]
+  * [[Installing Hadoop]]
 
 ### Chapter 6 - Clustering
 
-[A Tutorial on Spectral Clustering by Ulrike von Luxburg](http://www.kyb.mpg.de/fileadmin/user_upload/files/publications/attachments/Luxburg07_tutorial_4488%5B0%5D.pdf)
-
-[Hadoop's MapReduce tutorial](http://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html)
+  * [A Tutorial on Spectral Clustering](http://www.kyb.mpg.de/fileadmin/user_upload/files/publications/attachments/Luxburg07_tutorial_4488%5B0%5D.pdf) by Ulrike von Luxburg
 
 ### Chapter 7 - Recommendation
 
-[More on Bloom filters](http://citeseer.ist.psu.edu/viewdoc/download;jsessionid=6CA79DD1A90B3EFD3D62ACE5523B99E7?doi=10.1.1.127.9672&rep=rep1&type=pdf)
-
-[A tutorial on principle component analysis](http://arxiv.org/pdf/1404.1100.pdf)
+  * [Network Applications of Bloom Filters: A Survey](http://citeseer.ist.psu.edu/viewdoc/download;jsessionid=6CA79DD1A90B3EFD3D62ACE5523B99E7?doi=10.1.1.127.9672&rep=rep1&type=pdf) by Andrei Broder and Michael Mitzenmacher
+  * [A Tutorial on Principle Component Analysis](http://arxiv.org/pdf/1404.1100.pdf) [PDF] by Jonathon Shlens
 
 ### Chapter 8 - Network Analysis
 
 ### Chapter 9 - Time Series
 
-[FFT analysis of sound](https://clojurefun.wordpress.com/2013/12/22/spectrograms-with-overtone/)
+  * [Spectograms with Overtone](https://clojurefun.wordpress.com/2013/12/22/spectrograms-with-overtone/) by Mike Anderson
 
 ### Chapter 10 - Visualization
