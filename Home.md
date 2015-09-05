@@ -30,7 +30,7 @@ For a corollary see Tim Harford's [Cigarettes, damn cigarettes and statistics](h
 
 ### Chapter 5 - Big Data
 
-[[Installing Hadoop and Pig]]
+[[Installing Hadoop]]
 
 ### Chapter 6 - Clustering
 
