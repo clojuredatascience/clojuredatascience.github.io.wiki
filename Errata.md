@@ -1,5 +1,3 @@
-# Errata
-
 Try as we might to avoid errors creeping in, we're only human. Below are the mistakes that we've noticed since going to print. Please drop us an [email](mailto:henry@henrygarner.com) if you notice any others that belong on this list.
 
 ### Chapter 4
