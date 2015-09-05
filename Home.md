@@ -4,11 +4,9 @@ If you're confused about anything in the book and you're looking for clarificati
 
 ### Chapter 1 - Distributions
 
-[Election research](http://www.complex-systems.meduniwien.ac.at/elections/election.html) by the Complex Systems Research Group 
-
-[Distribution of the results](http://www.cke.edu.pl/images/files/matura/informacje_o_wynikach/2013/2013_Matura.pdf) of the Matura exam, Poland 2013
-
-[More UK Election results](http://www.electoralcommission.org.uk/our-work/our-research/electoral-data) from the Electoral Commission
+  * [Systematic detection of systematic election irregularities](http://www.complex-systems.meduniwien.ac.at/elections/election.html) including further datasets to analyse
+  * [Analysis of results, Poland's 2013 Matura exam](http://www.cke.edu.pl/images/files/matura/informacje_o_wynikach/2013/2013_Matura.pdf) [Polish]
+  * [The UK Electoral Commission's data downloads](http://www.electoralcommission.org.uk/our-work/our-research/electoral-data)
 
 ### Chapter 2 - Inference
 
