@@ -1,0 +1,15 @@
+# Errata
+
+Try as we might to avoid errors creeping in, we're only human. Below are the mistakes that we've noticed since going to print. Please drop us an [email](mailto:henry@henrygarner.com) if you notice any others that belong on this list.
+
+### Chapter 4
+
+  * Page 207: `ex-4-205` should read `ex-4-34`
+
+### Chapter 8
+
+  * Page 462: The creator of Minecraft is called Markus Persson, not Marcus as we incorrectly stated. We should have called him [Notch](http://twitter.com/notch) like everyone else.
+
+### Chapter 9
+
+  * Page 477: Data ordered "Jan", "Feb", "Mar" etc. is not ordered alphabetically. We know this really.
