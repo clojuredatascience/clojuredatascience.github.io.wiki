@@ -1,5 +1,9 @@
 Try as we might to avoid errors creeping in, we're only human. Below are the mistakes that we've noticed since going to print. Please drop us an [email](mailto:henry@henrygarner.com) if you notice any others that belong on this list.
 
+### Chapter 2
+
+  * Page 107: `ex-2-27` returns a *p*-value of 0.0055, not 0.007 as printed in the book
+
 ### Chapter 4
 
   * Page 207: `ex-4-205` should read `ex-4-34`
