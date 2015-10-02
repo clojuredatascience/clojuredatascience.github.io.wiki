@@ -4,6 +4,10 @@ Try as we might to avoid errors creeping in, we're only human. Below are the mis
 
   * Page 107: `ex-2-27` returns a *p*-value of 0.0055, not 0.007 as printed in the book
 
+### Chapter 3
+
+  * Page 162: `prediction-interval` function - let binding for `mse` should read `(/ rss dfe)`, not `(/ ssr dfe)` as printed in the book.
+
 ### Chapter 4
 
   * Page 207: `ex-4-205` should read `ex-4-34`
