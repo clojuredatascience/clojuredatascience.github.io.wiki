@@ -11,6 +11,7 @@ Try as we might to avoid errors creeping in, we're only human. Below are the mis
 ### Chapter 4
 
   * Page 207: `ex-4-205` should read `ex-4-34`
+  * Page 207: `bayes-classifier` function should take `data` as final argument. Corrected and updated code [here](https://github.com/clojuredatascience/ch4-classification/blob/0d6cdc041205177118aa403d9dfb00a76f66f4f2/src/cljds/ch4/bayes.clj#L18).
 
 ### Chapter 8
 
