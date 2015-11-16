@@ -6,10 +6,12 @@ Try as we might to avoid errors creeping in, we're only human. Below are the mis
 
 ### Chapter 3
 
+  * Page 148: The equation for R^2 contains `(y - y-hat)` in both the numerator and denominator. The denominator should be `(y - y-bar)` as demonstrated the subsequent code.
   * Page 162: `prediction-interval` function - let binding for `mse` should read `(/ rss dfe)`, not `(/ ssr dfe)` as printed in the book.
 
 ### Chapter 4
 
+  * Page 201: "If you test positive, the chances of actually having the disease are 99 / 99, or 50 percent". 99 / 99 should read 99 / 198
   * Page 207: `ex-4-205` should read `ex-4-34`
   * Page 207: `bayes-classifier` function should take `data` as final argument. Corrected and updated code [here](https://github.com/clojuredatascience/ch4-classification/blob/0d6cdc041205177118aa403d9dfb00a76f66f4f2/src/cljds/ch4/bayes.clj#L18).
 
