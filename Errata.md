@@ -1,5 +1,9 @@
 Try as we might to avoid errors creeping in, we're only human. Below are the mistakes that we've noticed since going to print. Please drop us an [email](mailto:henry@henrygarner.com) or [tweet us](http://twitter.com/henrygarner) if you notice any others that belong on this list.
 
+### Chapter 1
+
+  * Page 15: the five-number summary should be the 0, 0.25, 0.5, _**0.75**_, and 1.0 quantiles. Thanks [@edw](https://twitter.com/edw)!
+
 ### Chapter 2
 
   * Page 107: `ex-2-27` returns a *p*-value of 0.0055, not 0.007 as printed in the book
