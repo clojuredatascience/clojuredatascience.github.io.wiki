@@ -6,7 +6,7 @@ Try as we might to avoid errors creeping in, we're only human. Below are the mis
 
 ### Chapter 2
 
-  * Page 107: `ex-2-27` returns a *p*-value of 0.0055, not 0.007 as printed in the book
+  * Page 107: `ex-2-27` returns a *p*-value of 0.0055, not 0.007 as printed in the book.
 
 ### Chapter 3
 
@@ -15,9 +15,9 @@ Try as we might to avoid errors creeping in, we're only human. Below are the mis
 
 ### Chapter 4
 
-  * Page 201: "If you test positive, the chances of actually having the disease are 99 / 99, or 50 percent". 99 / 99 should read 99 / 198
-  * Page 207: `ex-4-205` should read `ex-4-34`
-  * Page 207: `bayes-classifier` function should take `data` as final argument. Corrected and updated code [here](https://github.com/clojuredatascience/ch4-classification/blob/0d6cdc041205177118aa403d9dfb00a76f66f4f2/src/cljds/ch4/bayes.clj#L18).
+  * Page 201: "If you test positive, the chances of actually having the disease are 99 / 99, or 50 percent". 99 / 99 should read 99 / 198.
+  * Page 207: `ex-4-205` should read `ex-4-34`.
+  * Page 207: `bayes-classifier` function should take `data` as final argument. Corrected and updated code [here].(https://github.com/clojuredatascience/ch4-classification/blob/0d6cdc041205177118aa403d9dfb00a76f66f4f2/src/cljds/ch4/bayes.clj#L18).
 
 ### Chapter 8
 
