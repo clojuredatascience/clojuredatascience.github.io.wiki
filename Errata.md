@@ -2,7 +2,8 @@ Try as we might to avoid errors creeping in, we're only human. Below are the mis
 
 ### Chapter 1
 
-  * Page 15: the five-number summary should be the 0, 0.25, 0.5, _**0.75**_, and 1.0 quantiles. Thanks [@edw](https://twitter.com/edw)!
+  * Page 14: _xi_ should read _x<sub>i</sub>_. (Thanks to [@edw](https://twitter.com/edw).)
+  * Page 15: the five-number summary should be the 0, 0.25, 0.5, _**0.75**_, and 1.0 quantiles. (Thanks to [@edw](https://twitter.com/edw).)
 
 ### Chapter 2
 
