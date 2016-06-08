@@ -2,6 +2,7 @@ Try as we might to avoid errors creeping in, we're only human. Below are the mis
 
 ### Chapter 1
 
+  * Page 13: It should be explicitly noted in the text that the variance and standard deviation equations presented are the _population_ versions. Chapter 2 discusses the difference between populations and samples. (Thanks to Alex Goico).
   * Page 14: _xi_ should read _x<sub>i</sub>_. (Thanks to [@edw](https://twitter.com/edw).)
   * Page 15: the five-number summary should be the 0, 0.25, 0.5, _**0.75**_, and 1.0 quantiles. (Thanks to [@edw](https://twitter.com/edw).)
 
